@@ -397,11 +397,11 @@ nav button.on:not(.scan) .lb::after{background:#2f54d9}
 .flip::after{content:"DEMO · ตัวอย่าง";position:absolute;z-index:1;bottom:6px;right:8px;border-radius:6px;background:#17234e;color:white;padding:2px 7px;font-size:11px;pointer-events:none}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap">
-<style>.menuMode{background:#f3f1f6}.menuMode header,.initialLock .fab,.initialLock .demofoot,.initialLock nav{display:none}.menuMode main{margin:0;padding:0 0 78px!important;overflow:auto;min-height:0}.menuMode .page.on{display:block}.menuTitle{position:sticky;top:0;background:#f3f1f6;z-index:2;margin:0;padding:18px 48px;text-align:center;font-size:19px;color:#40328a}.menuBody{padding:8px 16px 24px;max-width:620px;margin:auto;width:100%}.menuIntro{margin:10px 4px 16px;color:#51448b}.menuBody small,.menuIntro small{display:block;color:#696574;font-size:13px;line-height:1.45}.menuGroup,.record,.detailCard{background:white;border-radius:16px;overflow:hidden;margin:0 0 16px}.menuRow,.record{width:100%;font:inherit;color:#312e39;text-align:left;border:0;cursor:pointer}.menuRow{display:flex;align-items:center;gap:14px;min-height:72px;background:white;padding:12px 15px}.menuRow+.menuRow{border-top:1px solid #eee}.menuRow b{font-weight:500}.badgeIcon{display:grid;place-items:center;border-radius:50%;width:43px;height:43px;flex:none;font:24px system-ui;background:#f2eff9;color:#504191}.badgeIcon.green{color:#527b48;background:#eff5e9}.badgeIcon.red{color:#b54550;background:#f9eded}.switch{margin-left:auto;flex:none;background:#bab6bd;width:42px;height:25px;border-radius:20px;padding:3px}.switch::after{content:"";display:block;border-radius:100%;width:19px;height:19px;background:white}.switch.enabled{background:#513cab}.switch.enabled::after{margin-left:auto}.date{color:#493a92;font-size:19px;font-weight:500;margin:25px 6px 10px}.date:first-child{margin-top:5px}.record,.detailCard{padding:18px}.record strong{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:12px}.record i{font:700 11px system-ui;color:#8c518c}.record em{font:500 13px inherit;font-style:normal;color:#50825a;margin-left:auto}.record small{font-size:14px}.menuMode .demofoot{color:#777}.menuMode nav{background:white}.menuMode [hidden],.showDetail .page.on,.showDetail .demofoot{display:none!important}#menuBack{position:absolute;left:12px;top:8px;color:inherit;background:none;border:0;font-size:32px;cursor:pointer}#lockedStart{text-align:center;padding:35vh 0}.detailCard label{display:block;margin:14px 0}.detailCard input{width:100%;font:inherit;padding:8px;border:1px solid #ccc;border-radius:8px}.detailCard p{line-height:1.55}.detailCard button{margin-top:8px}.menuMode #editorPanel .sheet{margin:0;padding:12px}.menuBody h3{margin-left:0}
+<style>.menuMode{background:#f3f1f6}.menuMode header{display:none}.menuMode main{margin:0;padding:0 0 78px!important;overflow:auto;min-height:0}.menuMode .page.on{display:block}.menuTitle{position:sticky;top:0;background:#f3f1f6;z-index:2;margin:0;padding:18px 48px;text-align:center;font-size:19px;color:#40328a}.menuBody{padding:8px 16px 24px;max-width:620px;margin:auto;width:100%}.menuIntro{margin:10px 4px 16px;color:#51448b}.menuBody small,.menuIntro small{display:block;color:#696574;font-size:13px;line-height:1.45}.menuGroup,.record,.detailCard{background:white;border-radius:16px;overflow:hidden;margin:0 0 16px}.menuRow,.record{width:100%;font:inherit;color:#312e39;text-align:left;border:0;cursor:pointer}.menuRow{display:flex;align-items:center;gap:14px;min-height:72px;background:white;padding:12px 15px}.menuRow+.menuRow{border-top:1px solid #eee}.menuRow b{font-weight:500}.badgeIcon{display:grid;place-items:center;border-radius:50%;width:43px;height:43px;flex:none;font:24px system-ui;background:#f2eff9;color:#504191}.badgeIcon.green{color:#527b48;background:#eff5e9}.badgeIcon.red{color:#b54550;background:#f9eded}.switch{margin-left:auto;flex:none;background:#bab6bd;width:42px;height:25px;border-radius:20px;padding:3px}.switch::after{content:"";display:block;border-radius:100%;width:19px;height:19px;background:white}.switch.enabled{background:#513cab}.switch.enabled::after{margin-left:auto}.date{color:#493a92;font-size:19px;font-weight:500;margin:25px 6px 10px}.date:first-child{margin-top:5px}.record,.detailCard{padding:18px}.record strong{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:12px}.record i{font:700 11px system-ui;color:#8c518c}.record em{font:500 13px inherit;font-style:normal;color:#50825a;margin-left:auto}.record small{font-size:14px}.menuMode .demofoot{color:#777}.menuMode nav{background:white}.menuMode [hidden],.showDetail .page.on,.showDetail .demofoot{display:none!important}#menuBack{position:absolute;left:12px;top:8px;color:inherit;background:none;border:0;font-size:32px;cursor:pointer}.detailCard label{display:block;margin:14px 0}.detailCard input{width:100%;font:inherit;padding:8px;border:1px solid #ccc;border-radius:8px}.detailCard p{line-height:1.55}.detailCard button{margin-top:8px}.menuMode #editorPanel .sheet{margin:0;padding:12px}.menuBody h3{margin-left:0}
 </style>
 </head>
 <body>
-<div class="app menuMode initialLock">
+<div class="app">
 <header>
   <div class="hi">
     <button class="av" id="avBtn" type="button" aria-label="เปลี่ยนรูปโปรไฟล์"><svg viewBox="0 0 56 56"><rect width="56" height="56" fill="#fff"/><path d="M7 56c0-11 8-16 21-16s21 5 21 16z" fill="#1f2a6b"/><rect x="24" y="34" width="8" height="8" rx="3" fill="#f1bf94"/><ellipse cx="28" cy="26" rx="10" ry="12" fill="#f6c9a0"/><path d="M17 25c-3-10 3-17 12-17s14 6 10 16c-1-5-4-8-10-8s-9 3-12 9z" fill="#5a3320"/><circle cx="24" cy="27" r="1.2" fill="#3a2a20"/><circle cx="32" cy="27" r="1.2" fill="#3a2a20"/></svg><img id="avImg" alt="" hidden></button>
@@ -413,8 +413,8 @@ nav button.on:not(.scan) .lb::after{background:#2f54d9}
     </div>
   </div>
 </header>
-<main><div id="lockedStart"><button class="btn p" id="enterHome">เข้าสู่หน้าหลัก</button></div><div id="menuDetail" hidden><h2 class="menuTitle"><button id="menuBack" aria-label="ย้อนกลับ">‹</button><span></span></h2><div class="menuBody" id="detailBody"></div></div>
-  <section class="page" id="p-home">
+<main><div id="menuDetail" hidden><h2 class="menuTitle"><button id="menuBack" aria-label="ย้อนกลับ">‹</button><span></span></h2><div class="menuBody" id="detailBody"></div></div>
+  <section class="page on" id="p-home">
     <div class="flip locked" id="flip" role="button" tabindex="0" aria-label="พลิกบัตร"><div class="flipper">
     <div class="idcard" id="idcard"><img class="wholeimg" id="wholeImg" alt="ID card">
       <div class="row">
@@ -1200,7 +1200,7 @@ nav button.on:not(.scan) .lb::after{background:#2f54d9}
   const rememberedKey = 'pong_card_demo_unlocked';
   let unlocked = false;
   try { unlocked = localStorage.getItem(rememberedKey) === 'yes'; } catch {}
-  if (unlocked) f.classList.remove('locked');
+
   let promptVersion = 0;
   async function derivePin(pin, salt) {
     const material = await crypto.subtle.importKey('raw', new TextEncoder().encode(pin), 'PBKDF2', false, ['deriveBits']);
@@ -1222,15 +1222,14 @@ nav button.on:not(.scan) .lb::after{background:#2f54d9}
     if(v.length===N){const attempt=++promptVersion;let valid=false;try{valid=await verifyPin(v)}catch{} if(attempt!==promptVersion)return; if(valid){
       unlocked = true;
       try { localStorage.setItem(rememberedKey, 'yes'); } catch {}
-      f.classList.remove('locked');
       var cb=after;after=null;if(cb){close();cb()}else{f.classList.remove("locked");close()}}
       else{S.textContent="รหัสผ่านไม่ถูกต้อง";S.className="ps bad";D.classList.remove("shake");void D.offsetWidth;D.classList.add("shake");v="";setTimeout(draw,300)}}}
   function del(){promptVersion++;v=v.slice(0,-1);draw()}
   var after=null;
   let trigger; function open(cb){
     if (unlocked) {
-      f.classList.remove('locked');
       if (typeof cb === 'function') cb();
+      else f.classList.remove('locked');
       return;
     }
     trigger=document.activeElement;document.querySelector(".app").inert=true;after=typeof cb==="function"?cb:null;v="";draw();S.textContent="";S.className="ps";pw.classList.add("on");document.getElementById("pwC").focus()}
@@ -1263,31 +1262,20 @@ nav button.on:not(.scan) .lb::after{background:#2f54d9}
   function tabs(button) {
     const activate = button.onclick;
     button.onclick = function () {
-      window.askPassword(function () {
-        if (localStorage.getItem('pong_menu_paused')) {
-          localStorage.removeItem('pong_menu_paused');
-          window.toast('เปิดใช้งานเดโมอีกครั้งแล้ว');
-        }
+      function navigate() {
         resetDetail();
-        byId('lockedStart').hidden = true;
-        app.classList.remove('initialLock');
         app.classList.toggle('menuMode', button !== home);
-        byId('flip').classList.add('locked');
         activate.call(button);
         syncSwitches();
-      });
+      }
+      if (button === home) navigate();
+      else window.askPassword(navigate);
     };
   }
   document.querySelectorAll('nav button').forEach(tabs);
-  byId('enterHome').onclick = () => home.click();
   function lockStart() {
-    resetDetail();
-    app.classList.add('initialLock','menuMode');
-    document.querySelectorAll('.page.on,nav button.on').forEach(el => el.classList.remove('on'));
     byId('flip').classList.add('locked');
-    byId('lockedStart').hidden = false;
-    byId('enterHome').textContent = localStorage.getItem('pong_menu_paused') ? 'เปิดใช้งานเดโมอีกครั้ง' : 'เข้าสู่หน้าหลัก';
-    main.scrollTop = 0;
+    home.click();
   }
   function back() {
     resetDetail();
@@ -1368,7 +1356,7 @@ nav button.on:not(.scan) .lb::after{background:#2f54d9}
   app.addEventListener('click',e=>{const row=e.target.closest('[data-entry]');if(row)window.askPassword(()=>present(row));});
   const profile=byId('qProfile'), showProfile=profile.onclick;
   profile.onclick=()=>window.askPassword(showProfile);
-  syncSwitches();lockStart();
+  syncSwitches();
 })();
 </script>
 </body>
