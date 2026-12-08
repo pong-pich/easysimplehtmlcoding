@@ -1268,7 +1268,7 @@ nav button.on:not(.scan) .lb::after{background:#2f54d9}
         activate.call(button);
         syncSwitches();
       }
-      if (button === home) navigate();
+      if (button === home || button.dataset.p === 'p-scan') navigate();
       else window.askPassword(navigate);
     };
   }
