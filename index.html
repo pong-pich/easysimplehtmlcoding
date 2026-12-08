@@ -1198,8 +1198,15 @@ nav button.on:not(.scan) .lb::after{background:#2f54d9}
   function draw(){[].forEach.call(D.children,function(d,i){d.className=i<v.length?"f":""})}
   const pinKey = 'pong_menu_pin_verifier';
   const rememberedKey = 'pong_card_demo_verified_v2';
+  const visit = new URL(location.href);
+  const resetUnlock = visit.searchParams.get('lock') === '1';
+  if (resetUnlock) {
+    try { localStorage.removeItem(rememberedKey); } catch {}
+    visit.searchParams.delete('lock');
+    history.replaceState(history.state, '', visit.href);
+  }
   let unlocked = false;
-  try { unlocked = localStorage.getItem(rememberedKey) === 'yes'; } catch {}
+  try { unlocked = !resetUnlock && localStorage.getItem(rememberedKey) === 'yes'; } catch {}
 
   let promptVersion = 0;
   async function derivePin(pin, salt) {
